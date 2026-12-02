@@ -121,7 +121,7 @@ typst watch  --root . docs/project.typ build/typst/project.pdf   # live preview
 ```
 
 See `docs/TYPST.md` for conventions and gotchas. LaTeX is fully superseded; the old
-sources are kept for reference in `docs/legacy/`.
+sources were folded into `project.typ` and removed (see git history before Dec 2026).
 
 ## Layout
 
@@ -131,7 +131,8 @@ experiments/    runnable studies, one directory per study
 notebooks/      analysis notebooks (variance_diagnostics.ipynb is the current one)
 results/        per-study outputs; parquet is gitignored, summaries are tracked
                 (results/switching/report.md is the switching write-up)
-docs/           project.typ (canonical), TYPST.md, legacy/
+docs/           report.typ (the deliverable), project.typ (technical reference), TYPST.md,
+                Organizational/ (planning; start with "AI brief.md")
 tests/          pytest suite
 archive/        pre-refactor exploratory work, kept for reference only
 ```

@@ -9,8 +9,6 @@ terminal as `typst`.
 - **`project.typ`** — the canonical project reference: the RSA model, the
   detection scores and their variance formulas, the sequential test, and a
   summary of every experiment. Start here.
-- `legacy/` — superseded LaTeX and Typst sources, kept for provenance only.
-  Their content is folded into `project.typ`; do not edit them.
 
 ## Building
 

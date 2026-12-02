@@ -1254,7 +1254,7 @@ horizon rather than a miscomputed variance or a broken CLT.
   [`experiments/group1/`, `sus_variants/`], [The earlier studies and their analysis scripts],
   [`notebooks/`], [`sweep_analysis.ipynb`, `switching_analysis.ipynb` (the two analysis notebooks behind this document), `reproduce_paper.ipynb`, `sandbox.ipynb`],
   [`results/`], [One directory per dataset, each with `run_config.json`, `trajectories/`, `agg/` and `figures/`; parquet is gitignored and regenerable, figures and configs are tracked],
-  [`docs/`], [This document; `TYPST.md` for the toolchain; `legacy/` for superseded LaTeX sources],
+  [`docs/`], [This document; `TYPST.md` for the toolchain],
   [`tests/`], [`test_detection.py`, `test_sus_variants.py`, `test_switching.py`, `test_speaker2.py`, `test_replay.py`, `test_switching_runner.py`, `test_cache_versions.py`, `test_s2_model.py`, `test_game.py` --- 156 tests],
 )
 
